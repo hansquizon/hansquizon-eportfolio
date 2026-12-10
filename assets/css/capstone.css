@@ -15,7 +15,7 @@ body.aud-eng .plain{display:none!important}
 .cttl{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(64px,11vw,184px);line-height:.84;letter-spacing:-.012em;margin:22px 0 10px;max-width:12ch}
 .cttl .it{color:var(--bp);font-size:.9em}
 .jointstage{position:relative;margin:10px 0 30px;perspective:1400px}
-#heroJoint{width:100%;height:auto;display:block;transition:transform .6s var(--ease);transform-style:preserve-3d;overflow:visible}
+#heroJoint{width:100%;height:auto;display:block;transition:transform .6s var(--ease);transform-style:preserve-3d;overflow:hidden}
 .jctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:-6px}
 .cintro{margin-top:20px}
 .hl{color:var(--tx);background:linear-gradient(transparent 62%,rgba(92,200,255,.35) 62%);padding:0 2px}
