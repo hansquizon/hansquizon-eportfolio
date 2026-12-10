@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capstone · Locking precast walls together · Hans Quizon</title>
+<meta name="description" content="ENGR 499 capstone, Team F6: a practical shear key joint for precast concrete shear walls, for Kassian Dyck &amp; Associates.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0E12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0E12'/%3E%3Cpath d='M14 46V18h6v11h8V18h6v28h-6V35h-8v11z' fill='%23EEEAE2'/%3E%3Cpath d='M40 18h10l-5 9z M40 46h10l-5-9z' fill='%23FF7A1A'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/capstone.css">
+</head>
+<body data-page="capstone">
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="loader" aria-hidden="true">
+  <div class="mono" style="color:var(--or)">Surveying site · STA 0+000</div>
+  <div class="num"><b>000</b><small>%</small></div>
+  <div class="bar"><i></i></div>
+  <div class="meta mono"><span>Hans Quizon</span><span>ENGR 499 ePortfolio</span></div>
+</div>
+<div class="curtain" aria-hidden="true"><div class="lift"></div><div class="rebar"></div><div class="lbl"><div class="disp">Loading</div><span class="mono">Lowering panel into place</span></div></div>
+<div class="tape" aria-hidden="true"><i></i></div>
+
+<header class="topbar">
+  <a href="index.html" class="logo" aria-label="Hans Quizon, home"><span class="it">Hans</span><span class="disp">Quizon</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a class="nl" href="index.html" data-label="About">01 About</a>
+    <a class="nl" href="capstone.html" data-label="Capstone" aria-current="page">02 Capstone</a>
+    <a class="nl" href="reflection.html" data-label="Reflection">03 Reflection</a>
+    <a class="btn sm pri email" href="mailto:hansqzn@gmail.com">Email me <span class="ar">↗</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"><span></span><span></span></span></button>
+  </nav>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="ml" aria-label="Site pages">
+    <a href="index.html"><span class="n">01</span>About <span class="it">me</span></a>
+    <a href="capstone.html" data-label="Capstone"><span class="n">02</span>Capstone</a>
+    <a href="reflection.html" data-label="Reflection"><span class="n">03</span>Reflection</a>
+  </nav>
+  <div class="mr">
+    <p class="mono" style="color:var(--mu)">ENGR 499 · UBC Okanagan · 2026–27</p>
+    <p style="font-family:var(--serif);font-style:italic;font-size:34px;line-height:1.15;color:var(--tx)">Designing highways on screen, building in the field, and locking precast walls together.</p>
+    <div class="row"><a class="btn sm pri" href="mailto:hansqzn@gmail.com">Email <span class="ar">↗</span></a><a class="btn sm" href="https://www.linkedin.com/in/hansquizon/" target="_blank" rel="noopener">LinkedIn <span class="ar">↗</span></a></div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="chero" id="top" aria-label="Capstone introduction">
+  <div class="blueprint" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="chead">
+      <div class="eyebrow"><span class="n">02</span> ENGR 499 Capstone · Team F6</div>
+      <div class="aud seg" role="group" aria-label="Choose reading level">
+        <button type="button" aria-pressed="true" data-aud="all">All</button>
+        <button type="button" aria-pressed="false" data-aud="plain">Plain language</button>
+        <button type="button" aria-pressed="false" data-aud="eng">For engineers</button>
+      </div>
+    </div>
+    <h1 class="cttl" data-split>Locking precast walls <span class="it">together.</span></h1>
+    <div class="jointstage" id="jointStage">
+      <svg id="heroJoint" viewBox="0 0 1200 560" role="img" aria-label="Animated drawing of our proposed joint: two precast panels, a grout bed, two hexagonal grouted keys and two 15M dowels resisting in-plane shear V."></svg>
+      <div class="jctrl">
+        <button class="btn sm" id="explodeBtn" type="button" aria-pressed="false">↕ Explode the joint</button>
+        <button class="btn sm ghost" id="shearBtn" type="button">⇄ Apply shear</button>
+      </div>
+    </div>
+    <div class="cintro grid2 top">
+      <p class="lead">Canada needs to build homes faster, and precast concrete walls help: the panels are cast in a factory and stacked on site like giant building blocks. But a wall is only as strong as the seams between its panels. We're designing a shear key joint that is <span class="hl">stronger</span> than a plain grouted joint, fails <span class="hl">gradually</span> instead of suddenly, and is <span class="hl">simple to build</span>. We'll test it in the UBCO Structures Lab in January.</p>
+      <dl class="meta4">
+        <div><dt class="mono">Client</dt><dd>Kassian Dyck &amp; Associates</dd></div>
+        <div><dt class="mono">Faculty</dt><dd>Dr. L. Tobber · Dr. A. Rteil</dd></div>
+        <div><dt class="mono">My role</dt><dd>Procurement &amp; logistics lead</dd></div>
+        <div data-now><dt class="mono">Status · <span data-now-tag>Now</span></dt><dd><span data-now-t>Casting specimens</span><small data-now-s>Formwork, cages and casting · Dec 7–16, 2026</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<div class="marquee hazard" aria-hidden="true"><div class="inner"><div class="track">
+  <div class="item">Keyed<span class="dot"></span></div><div class="item"><span class="it">ductile</span><span class="dot"></span></div><div class="item">Buildable<span class="dot"></span></div><div class="item"><span class="it">two keys</span><span class="dot"></span></div><div class="item">Two dowels<span class="dot"></span></div><div class="item"><span class="it">one clear test</span><span class="dot"></span></div>
+</div></div></div>
+
+<!-- ================= TOC ================= -->
+<nav class="ctoc" aria-label="On this page">
+  <a href="#problem"><span>01</span>Problem</a><a href="#exists"><span>02</span>What exists</a><a href="#evolve"><span>03</span>Evolution</a><a href="#keylab"><span>04</span>Key lab</a><a href="#design"><span>05</span>Final design</a><a href="#builder"><span>06</span>Joint builder</a><a href="#sim"><span>07</span>Try it</a><a href="#reqs"><span>08</span>Requirements</a><a href="#role"><span>09</span>My role</a><a href="#next"><span>10</span>What's next</a>
+</nav>
+
+<!-- ================= 01 PROBLEM ================= -->
+<section class="sec" id="problem" aria-labelledby="p-h">
+  <div class="wrap grid2">
+    <div>
+      <div class="eyebrow"><span class="n">01</span> The problem</div>
+      <h2 class="h2" id="p-h">The joint is the <span class="it">weak link.</span></h2>
+      <p class="lead">The horizontal joints between stacked panels carry wind and earthquake loads from one panel to the next, and they're usually weaker and more flexible than the panels themselves. <b>Shear keys</b> are grout-filled notches that lock the panels together. In tests they snap all at once, though, and Canada has no standard way to design them.</p>
+      <div class="note eng"><span class="mono">For engineers</span><p>The joint carries in-plane shear V across a ~20 mm grout bed. Our test applies <b>no axial load</b>, so friction can't help. Resistance has to come from key bearing (interlock) and dowel action.</p></div>
+    </div>
+    <figure data-reveal>
+      <div class="fig"><img src="assets/img/fig-context.jpg" alt="Diagram of a precast shear wall with horizontal joints between panels highlighted in orange" width="1600" height="921" loading="lazy"></div>
+      <figcaption class="cap"><b>Figure 1.</b> A precast shear wall. The orange horizontal joints are the focus of this project. Click any figure to enlarge it.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 02 WHAT EXISTS ================= -->
+<section class="sec tight exists" id="exists" aria-labelledby="e-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">02</span> What exists</div>
+    <h2 class="h2" id="e-h">Everything out there was <span class="it">missing something.</span></h2>
+    <div class="grid2 top">
+      <figure data-reveal>
+        <div class="fig"><img src="assets/img/fig-existing.jpg" alt="Six existing horizontal-joint solutions: plain grouted, continuity bars, post-tensioned, multiple grouted keys, keyed bridge joint and castellated keys" width="1600" height="1134" loading="lazy"></div>
+        <figcaption class="cap"><b>Figure 2.</b> Existing horizontal-joint solutions (schematic). Blue = grout, red = steel. From our design brief, based on Soudki et al. (1996).</figcaption>
+      </figure>
+      <div>
+        <p class="lead">Friction joints need clamping we don't have. Continuity bars only engage after the joint slips. Multiple grouted keys give high capacity, but in cyclic tests <b>every key cracked at once</b>.</p>
+        <div class="targets">
+          <button class="target" type="button" aria-pressed="false"><span class="tn">01</span><b>Keyed</b><span>with no axial clamping needed</span><i aria-hidden="true">✓</i></button>
+          <button class="target" type="button" aria-pressed="false"><span class="tn">02</span><b>Ductile</b><span>failing gradually and with warning</span><i aria-hidden="true">✓</i></button>
+          <button class="target" type="button" aria-pressed="false"><span class="tn">03</span><b>Buildable</b><span>with simple forms and transparent equations</span><i aria-hidden="true">✓</i></button>
+        </div>
+        <p class="targetmsg" id="targetMsg" aria-live="polite">No existing detail combined all three. <span class="muted">Tick all three to set our target.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 EVOLUTION ================= -->
+<section class="sec evolve" id="evolve" aria-labelledby="ev-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">03</span> How it evolved</div>
+    <h2 class="h2" id="ev-h">Six stages from idea to <span class="it">final design.</span></h2>
+    <p class="lead">Client feedback, lab limits and hand calculations each changed the design. Scroll through the stages, or jump to one.</p>
+    <div class="rail" id="evRail" role="tablist" aria-label="Design stages"></div>
+    <div class="evgrid">
+      <div class="evstick"><div class="evfig card" id="evFig" aria-live="polite"></div><div class="evbar"><i id="evBar"></i></div></div>
+      <div class="evsteps" id="evSteps"></div>
+    </div>
+  </div>
+</section>
+
+<!-- pencil to production -->
+<section class="sec tight" aria-labelledby="pp-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">From pencil to production</span></div>
+    <h2 class="h2" id="pp-h">Sketch → calcs → <span class="it">drawings.</span></h2>
+    <figure data-reveal="clip">
+      <div class="fig"><img src="assets/img/fig-sketch-to-drawing.jpg" alt="Four stages: failure-mode sketches, hand calculations, the Rev A drawing set and the final reinforcement drawing" width="2000" height="747" loading="lazy"></div>
+      <figcaption class="cap"><b>Figure 3.</b> The design team's failure-mode sketches and hand calculations, the Rev A drawing set I prepared, and the final reinforcement drawing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 04 KEY LAB ================= -->
+<section class="sec keylab" id="keylab" aria-labelledby="k-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">04</span> Real iteration · Key geometry lab</div>
+    <h2 class="h2" id="k-h">A bigger, <span class="it">buildable</span> key</h2>
+    <p class="lead">Rev A (Nov 19) used small 46 × 20 mm recesses sized from our first hand calcs. After design review with the client, the final drawing (Dec 2) enlarged them to <b>150 × 100 mm hexagonal keys</b>. The 60° sides stayed the same so the forms still release cleanly.</p>
+    <div class="klab">
+      <div class="card kcard">
+        <div class="kpresets seg" role="group" aria-label="Key presets">
+          <button type="button" aria-pressed="false" data-kp="revA">Rev A · Nov 19</button>
+          <button type="button" aria-pressed="true" data-kp="final">Final · Dec 2</button>
+          <button type="button" aria-pressed="false" data-kp="custom">Custom</button>
+        </div>
+        <svg id="keySvg" viewBox="0 0 640 420" role="img" aria-label="Cross-section of the key recess in the upper and lower panel, redrawn as you change the sliders"></svg>
+        <div class="kctrls">
+          <div class="ctrl"><label for="kw">Recess width w <output id="kwo">150 mm</output></label><input id="kw" type="range" min="40" max="220" step="1" value="150"></div>
+          <div class="ctrl"><label for="kd">Recess depth d <output id="kdo">100 mm</output></label><input id="kd" type="range" min="10" max="120" step="1" value="100"></div>
+          <div class="ctrl"><label for="kt">Side angle θ <output id="kto">60°</output></label><input id="kt" type="range" min="45" max="80" step="1" value="60"></div>
+        </div>
+      </div>
+      <div class="kside">
+        <div class="formula card"><span class="mono muted">Flat width at the base of the recess</span><div class="eq">b = w − 2d / tan θ</div><p class="muted" style="font-size:14px">Rev A: 46 − 2(20)/tan 60° = 22.9 mm · Final: 150 − 2(100)/tan 60° = 34.5 mm</p></div>
+        <div class="kpis">
+          <div class="kpi"><b id="kb">34.5 mm</b><span>flat width b</span></div>
+          <div class="kpi"><b id="ka">0.0</b><span>grout area per recess (×10³ mm²)</span></div>
+          <div class="kpi"><b id="kr">—</b><span>vs. Rev A recess area</span></div>
+        </div>
+        <p class="kwarn" id="kWarn" role="status"></p>
+        <figure>
+          <div class="fig"><img src="assets/img/fig-key-iteration.jpg" alt="Key recess detail, Rev A 46 by 20 millimetres compared with the final 150 by 100 millimetre hexagonal key" width="1800" height="770" loading="lazy"></div>
+          <figcaption class="cap"><b>Figure 4.</b> Key recess detail, Rev A vs. final.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 FINAL DESIGN ================= -->
+<section class="sec design" id="design" aria-labelledby="d-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">05</span> The final design</div>
+    <h2 class="h2" id="d-h">Two keys. Two dowels. <span class="it">One clear test.</span></h2>
+    <div class="grid2 top">
+      <div>
+        <div class="note plain"><span class="mono">In plain terms</span><p>Two grout-filled hexagonal "teeth" lock the panels together, and two steel bars cross the joint. When the teeth crack, the bars keep holding.</p></div>
+        <div class="note eng"><span class="mono">For engineers</span><p>150 × 100 mm keys with 60° sides, two 15M dowels in Ø40 grouted ducts, and 1100 × 945 × 140 mm panels at 30 MPa, each about 350 kg.</p></div>
+        <div class="specs">
+          <div><b data-count="1100">0</b><span>mm long</span></div>
+          <div><b data-count="945">0</b><span>mm tall</span></div>
+          <div><b data-count="140">0</b><span>mm thick</span></div>
+          <div><b data-count="30">0</b><span>MPa concrete</span></div>
+          <div><b data-count="350">0</b><span>kg per panel (approx.)</span></div>
+          <div><b data-count="20">0</b><span>mm grout joint (approx.)</span></div>
+        </div>
+      </div>
+      <figure data-reveal>
+        <div class="fig"><img src="assets/img/fig-proposed-detail.jpg" alt="Joint elevation of specimen S2 with two grouted hexagonal keys and two 15M dowels, with a key detail" width="1800" height="906" loading="lazy"></div>
+        <figcaption class="cap"><b>Figure 5.</b> Proposed joint, specimen S2: grouted hexagonal keys bear across the joint, 15M dowels keep carrying load after the keys crack, and 60° sides release from simple formwork.</figcaption>
+      </figure>
+    </div>
+
+    <!-- Panel X-ray -->
+    <div class="xray card" id="xray">
+      <div class="xhead">
+        <div><span class="mono" style="color:var(--or)">Interactive · Panel X-ray</span><h3 class="h3" style="margin-top:8px">See inside a panel</h3><p class="muted" style="font-size:15px;max-width:52ch">Toggle the layers, switch specimens and hover or tap any part. Redrawn from our reinforcement drawing (Figure 6).</p></div>
+        <div class="seg" role="group" aria-label="Specimen">
+          <button type="button" aria-pressed="false" data-xs="S1">S1</button>
+          <button type="button" aria-pressed="true" data-xs="S2">S2</button>
+          <button type="button" aria-pressed="false" data-xs="S3">S3</button>
+        </div>
+      </div>
+      <div class="xlayers" role="group" aria-label="Layers">
+        <button class="chip on" type="button" aria-pressed="true" data-xl="keys"><i style="background:var(--bp)"></i>Key recesses</button>
+        <button class="chip on" type="button" aria-pressed="true" data-xl="ducts"><i style="background:var(--red)"></i>Dowel ducts</button>
+        <button class="chip on" type="button" aria-pressed="true" data-xl="v1"><i style="background:#FF8A7A"></i>V1 · 4-15M corner bars</button>
+        <button class="chip on" type="button" aria-pressed="true" data-xl="v2"><i style="background:#FFB4A8"></i>V2 · 6-10M bars</button>
+        <button class="chip on" type="button" aria-pressed="true" data-xl="h1"><i style="background:var(--or2)"></i>H1 · 10M hoops</button>
+        <button class="chip on" type="button" aria-pressed="true" data-xl="lugs"><i style="background:var(--lime)"></i>Lifting lugs</button>
+        <button class="chip on" type="button" aria-pressed="true" data-xl="dims"><i style="background:var(--mu)"></i>Dimensions</button>
+      </div>
+      <div class="xwrap"><svg id="xraySvg" viewBox="-120 -110 1340 1170" role="img" aria-label="Front elevation of a precast test panel showing reinforcement, key recesses, dowel ducts and lifting lugs"></svg><div class="xtip" id="xTip" role="status" aria-live="polite"></div></div>
+      <p class="cap" id="xNote">S2: two key recesses and two Ø40 dowel ducts, 500 mm deep. 25 mm clear cover at the faces, 30 mm at the ends. Source: Figure 6.</p>
+    </div>
+    <figure class="xsrc">
+      <div class="fig"><img src="assets/img/fig-panel-reinforcement.jpg" alt="Precast wall panel reinforcement drawing: front elevation and section A-A" width="1600" height="1560" loading="lazy"></div>
+      <figcaption class="cap"><b>Figure 6.</b> Precast wall panel reinforcement (final, Dec 2).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 06 JOINT BUILDER ================= -->
+<section class="sec builder" id="builder" aria-labelledby="b-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">06</span> Interactive · Joint builder</div>
+    <h2 class="h2" id="b-h">Why <span class="it">two</span> keys, not three?</h2>
+    <p class="lead">Build a joint and see its predicted peak shear against the lab's limits. Three specimens test the ideas: S1 is the control, S2 is our design and S3 isolates what the dowels add.</p>
+    <div class="bgrid">
+      <div class="card bctrl">
+        <div class="bq"><span class="mono">Shear keys</span><div class="seg" role="group" aria-label="Number of keys"><button type="button" aria-pressed="false" data-bk="0">None</button><button type="button" aria-pressed="true" data-bk="2">Two</button><button type="button" aria-pressed="false" data-bk="3">Three</button></div></div>
+        <div class="bq"><span class="mono">15M dowels</span><div class="seg" role="group" aria-label="Dowels"><button type="button" aria-pressed="false" data-bd="0">None</button><button type="button" aria-pressed="true" data-bd="1">Two</button></div></div>
+        <svg id="bJoint" viewBox="0 0 400 250" role="img" aria-label="Drawing of the joint you built"></svg>
+        <div class="bout" aria-live="polite">
+          <span class="tag" id="bTag">Specimen S2</span>
+          <h3 class="h3" id="bH">S2: Hex keys + dowels</h3>
+          <p id="bP">The keys bear across the joint for high peak capacity, and the dowels keep carrying load after the keys crack. That is our ductility target.</p>
+        </div>
+      </div>
+      <div class="card bchart">
+        <svg id="bChart" viewBox="0 0 460 300" role="img" aria-label="Bar chart of predicted peak shear for each configuration against the 160 kN DR2 limit and 200 kN actuator"></svg>
+        <div class="kpis">
+          <div class="kpi"><b id="bK1">≈ 112 kN</b><span>predicted peak shear</span></div>
+          <div class="kpi"><b id="bK2">≈ 2.9×</b><span id="bK2l">S2 / S1 (DR3 needs ≥ 1.25×)</span></div>
+          <div class="kpi"><b id="bK3">✓ Pass</b><span>DR2: peak ≤ 160 kN</span></div>
+        </div>
+        <p class="cap">Preliminary hand-calculation predictions from the design brief, based on an earlier key geometry. They will be updated and then checked against the January tests.</p>
+      </div>
+    </div>
+    <figure class="bfig" data-reveal>
+      <div class="fig"><img src="assets/img/fig-specimens.jpg" alt="Three specimens: S1 baseline control with a plain grout joint, S2 with two hexagonal keys and two dowels, S3 with two hexagonal keys only" width="1800" height="826" loading="lazy"></div>
+      <figcaption class="cap"><b>Figure 7.</b> The three specimens. Each panel is 1100 × 945 × 140 mm with a grouted joint about 20 mm thick.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 07 SIMULATOR ================= -->
+<section class="sec sim" id="sim" aria-labelledby="s-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">07</span> Try it</div>
+    <h2 class="h2" id="s-h">Push the joint and watch it <span class="it">respond.</span></h2>
+    <p class="lead">Drag the slider to increase slip. A typical keyed joint (grey) cracks at its peak and drops off. Our target (blue) keeps carrying load as the dowels engage. <b>These are illustrative curves, not test data.</b></p>
+    <div class="simgrid">
+      <div class="card"><svg id="simC" viewBox="0 0 400 240" role="img" aria-label="Load versus slip curves for a typical keyed joint and our target"></svg></div>
+      <div class="card"><svg id="simJ" viewBox="0 0 400 200" role="img" aria-label="The joint deforming as slip increases"></svg>
+        <div class="ctrl" style="margin-top:14px"><label for="simS">Slip across the joint <output id="simO">0.0 mm</output></label><input id="simS" type="range" min="0" max="100" step="0.1" value="0"></div>
+        <div class="simbtns"><button class="btn sm" id="simPlay" type="button">▶ Run the test</button><button class="btn sm ghost" id="simReset" type="button">Reset</button></div>
+        <div class="kpis" style="margin-top:14px"><div class="kpi"><b id="simR1" style="color:var(--bp)">0%</b><span>Our target: load held (% of peak)</span></div><div class="kpi"><b id="simR2">0%</b><span>Typical keyed joint</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 REQUIREMENTS ================= -->
+<section class="sec reqs" id="reqs" aria-labelledby="r-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">08</span> How we'll know</div>
+    <h2 class="h2" id="r-h">Seven pass/fail <span class="it">requirements.</span></h2>
+    <p class="lead">The client asked for <b>ductile, stronger, buildable</b>. We turned that into measurable tests. Hover over or tap a card to flip it.</p>
+    <div class="flips">
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR1</span><b>Joint fails first</b><small>Tap to see the test</small></span><span class="fb">Panel shear capacity ≥ 1.5× the predicted joint capacity: about 410 kN vs. the 240 kN needed.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR2</span><b>Actuator can break it</b><small>Tap to see the test</small></span><span class="fb">Predicted peak ≤ 160 kN (80% of the 200 kN actuator). This is why the design has two keys, not three.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR3</span><b>Stronger</b><small>Tap to see the test</small></span><span class="fb">S2 peak ≥ 1.25× the S1 control. The preliminary prediction is about 2.9×.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR4</span><b>Ductile</b><small>Tap to see the test</small></span><span class="fb">S2 holds ≥ 80% of peak load up to 5 mm of slip. Earlier keyed joints dropped at under 1 mm.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR5</span><b>Buildable</b><small>Tap to see the test</small></span><span class="fb">No spall deeper than 5 mm or crack wider than 0.1 mm at demolding. Keys within ±3 mm.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR6</span><b>Safe to lift</b><small>Tap to see the test</small></span><span class="fb">Four lifting lugs per 350 kg panel, factor of safety ≥ 4, and no new cracks.</span></span></button>
+      <button class="flip" type="button" aria-pressed="false"><span class="fr"><span class="ff"><span class="mono">DR7</span><b>On schedule</b><small>Tap to see the test</small></span><span class="fb">Grout ≥ 30 MPa at test. All new panels cast by Dec 16 so testing can run in January.</span></span></button>
+      <div class="flip donutcard"><div class="donut"><svg id="donut" viewBox="0 0 200 200" role="img" aria-label="Weighted criteria donut chart"></svg><div class="dc"><b id="dcV">100%</b><span id="dcL">Weighted score</span></div></div><div class="dleg" id="dLeg"></div></div>
+    </div>
+
+    <!-- quiz -->
+    <div class="quiz card" id="quiz">
+      <div class="qhead"><span class="mono" style="color:var(--or)">Quick check · 3 questions</span><span class="mono muted" id="qScore">0 / 3</span></div>
+      <div id="qBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 ROLE ================= -->
+<section class="sec role" id="role" aria-labelledby="ro-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">09</span> My contribution</div>
+    <h2 class="h2" id="ro-h">The link between design, <span class="it">supplier and lab.</span></h2>
+    <p class="lead">I ran procurement and logistics on my own from day one. My hardest problem so far has been getting materials to UBCO in time for us to cast before the December 16 lab deadline. I solved it by keeping information organized, checking details with the right person before they could affect another party, and keeping communication quick and consistent. <b>Click the nodes.</b></p>
+    <div class="rgrid">
+      <div class="card rnet"><svg id="rSvg" viewBox="0 0 440 300" role="group" aria-label="Network of the people I coordinate with"></svg></div>
+      <div class="card rinfo" id="rInfo" aria-live="polite"></div>
+    </div>
+    <div class="grid2 top" style="margin-top:clamp(50px,6vw,80px)">
+      <div>
+        <div class="eyebrow"><span class="n">My drawings</span></div>
+        <h3 class="h2" style="font-size:clamp(40px,5vw,76px)">From sketches to <span class="it">drawings</span></h3>
+        <p class="lead">I turned the design team's hand sketches into one readable sheet with an elevation, key and section details, an exploded isometric, and a pricing table. That way the supplier, lab and client all work from the same information.</p>
+      </div>
+      <figure data-reveal>
+        <div class="fig"><img src="assets/img/fig-revA-overview.jpg" alt="Specimen overview drawing sheet, Rev A, with elevation, key detail, section, exploded isometric and pricing table" width="1800" height="1164" loading="lazy"></div>
+        <figcaption class="cap"><b>Figure 8.</b> Specimen overview sheet, Rev A, Nov 19, 2026 (preliminary, for pricing only).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 10 NEXT ================= -->
+<section class="sec nextup" id="next" aria-labelledby="n-h">
+  <div class="wrap">
+    <div class="eyebrow"><span class="n">10</span> What's next</div>
+    <h2 class="h2" id="n-h">From drawings to <span class="it">data.</span></h2>
+    <div class="countdown card" id="countdown" aria-live="polite">
+      <div><span class="mono" id="cdLbl">Casting deadline · Dec 16, 2026</span><div class="cdnum"><span id="cdD">0</span><small>days</small><span id="cdH">0</span><small>hrs</small><span id="cdM">0</span><small>min</small></div></div>
+      <p class="muted" id="cdSub">Until all new panels must be cast so testing can run in January.</p>
+    </div>
+    <ol class="miles" id="miles">
+      <li data-s="20261001" data-e="20261130"><span class="mono">Oct–Nov</span><b>Scope, research, design</b></li>
+      <li data-s="20261202" data-e="20261202"><span class="mono">Dec 2</span><b>Final drawings, materials ordered</b></li>
+      <li data-s="20261207" data-e="20261216"><span class="mono">Dec 7–16</span><b>Formwork, cages, casting</b></li>
+      <li data-s="20270101" data-e="20270131"><span class="mono">January</span><b>Test S1, S2 and S3</b></li>
+      <li data-s="20270201" data-e="20270430"><span class="mono">Feb–Apr</span><b>Analysis, equation, final report</b></li>
+    </ol>
+    <p class="cap" id="milesCap">Status updates automatically with today's date.</p>
+    <figure style="margin-top:40px" data-reveal>
+      <div class="fig"><img src="assets/img/fig-schedule.jpg" alt="Gantt chart of the project schedule from October 2026 to April 2027" width="1800" height="1077" loading="lazy"></div>
+      <figcaption class="cap"><b>Figure 9.</b> Project schedule as of Nov 29. Green = complete, orange = in progress, blue = upcoming.</figcaption>
+    </figure>
+
+    <div class="matters grid2 top">
+      <div>
+        <div class="eyebrow"><span class="n">Why it matters</span></div>
+        <h3 class="h2" style="font-size:clamp(40px,5vw,76px)">Faster, safer housing, <span class="it">without overclaiming</span></h3>
+      </div>
+      <p class="lead" style="padding-top:20px">A tested, predictable joint gives designers a practical option for precast walls in seismic regions. But three specimens without replicates or safety factors can't support design use on their own. Our final report will state those limits and recommend cyclic and replicate testing first.</p>
+    </div>
+    <div class="team">
+      <span class="mono">Team F6</span>
+      <ul><li>M. Chai</li><li>D. Eroglu</li><li>N. Kaiser</li><li class="me">H. Quizon</li><li>L. Soderholm-Martell</li><li>A. van der Tas</li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <a class="next" href="reflection.html" data-label="Reflection">
+    <span class="lbl"><span class="mono muted">Next · 03</span><span class="disp">Reflection</span></span>
+    <span class="circle" aria-hidden="true">→</span>
+  </a>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="big"><span class="it">Let's build</span>Something solid</div>
+    <div class="cols">
+      <div><p class="mono muted" style="margin-bottom:10px">Hans Quizon</p><p>Final-year civil engineering student at UBC Okanagan. EIT-bound in 2027, aiming for transportation design in Vancouver.</p></div>
+      <div><p class="mono muted" style="margin-bottom:10px">Pages</p><a href="index.html">01 About</a><a href="capstone.html" data-label="Capstone">02 Capstone</a><a href="reflection.html" data-label="Reflection">03 Reflection</a></div>
+      <div><p class="mono muted" style="margin-bottom:10px">Connect</p><a href="mailto:hansqzn@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/hansquizon/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+    </div>
+    <div class="base mono"><span>© <span data-year>2026</span> Hans Quizon · ENGR 499 ePortfolio</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/capstone.js"></script>
+</body>
+</html>
