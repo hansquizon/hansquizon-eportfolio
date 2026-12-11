@@ -174,7 +174,7 @@
      ========================================================= */
   var typed = $('#typed');
   if (typed) {
-    var words = ['Civil Engineering · UBC Okanagan', 'Procurement & logistics lead, ENGR 499', 'Future transportation EIT'], wi = 0, ci = 0, del = false;
+    var words = ['Civil Engineering · UBC Okanagan', 'Procurement & logistics lead, ENGR 499', 'EIT-bound · 2027'], wi = 0, ci = 0, del = false;
     if (RM) typed.textContent = words[0];
     else (function tick() {
       var w = words[wi]; typed.textContent = w.slice(0, ci);
